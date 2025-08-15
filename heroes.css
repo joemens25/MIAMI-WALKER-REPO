@@ -1,0 +1,290 @@
+.heroes-section img{
+    width: 307px;
+    margin-left: 30px;
+    margin-top: 40px;
+    position: relative;
+}
+.miami-text{
+    position: relative;
+    font-size: 50px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-align: center;
+}
+.miami{
+    color: #fff;
+    position: absolute;
+    top: -70px;
+    left: 100px;
+}
+.award-winning-text p{
+    font-size: 14px;
+    text-align: center;
+    padding: 30px 50px;
+    line-height: 23px;
+    color: #666666;
+}
+.book-a-call{
+    position: relative;
+    display: flex;
+    margin-left: 140px;
+    margin-top: -10px;
+}
+.button-up button{
+    width: 103px;
+    height: 40px;
+    margin-top: 30px;
+    background: #000;
+    color: #fff;
+    font-weight: 700px;
+    font-size: 14px;
+    position: absolute;
+    top: -5px;
+    left: -8px;
+    cursor: pointer;
+    border: none;
+}
+.button-down button{
+    width: 100px;
+    height: 40px;
+    margin-top: 30px;
+    background: linear-gradient(to left,#EE346C, #4C34E3);
+    border: none;
+    font-weight: 700px;
+    font-size: 14px;
+}
+.button-up button:hover{
+    background: linear-gradient(to right, #4C34E3, #EE346C);
+    transform: scale(1.25);
+    border-radius: 5px;
+}
+/*TRUSTED BY SECTION*/
+.trusted-by{
+    font-size: 12px;
+    font-weight: 500;
+    color: #12141DCC;
+    text-align: center;
+    margin-top: 90px;
+}
+.icons{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 40px;
+}
+.paperz, .gobona{
+    display: none;
+    gap: 10px;
+}
+.paperz-icon img, .gobona-icon img{
+    width: 17.23px;
+    color: #04091E;
+}
+.paperz-image img, .gobona-image img{
+    width: 66.68px;
+}
+.paperz p, .gobona-image p{
+    font-size: 6px;
+    color: #04091E;
+}
+.dorfus img{
+    width: 66.68px;
+}
+.martino, .square{
+    display: flex;
+    gap: 10px;
+}
+.martino-icon img, .square-icons img{
+    width: 17.23px;
+}
+.martino-image img, .square-image img{
+    width: 66.68px;
+}
+.martino-image p, .square-image p{
+    font-size: 6px;
+    text-align: end;
+}
+@media(min-width: 600px) and (max-width:899px){
+    .heroes-section{
+        display: flex;
+        flex-direction: row-reverse;
+        padding: 40px 40px;
+    }
+    .heroes-section img{
+        width: 690px;
+        margin-left: 0px;
+        margin-top: 0px;
+        position: relative;
+    }
+    .miami-text{
+        position: relative;
+        font-size: 76px;
+        font-weight: 800;
+        letter-spacing: 3px;
+        text-align: left;
+        margin-top: 50px;
+        line-height: 70px;
+    }
+    .miami{
+        font-size: 83px;
+    }
+    .walker span{
+        position: absolute;
+        color: #fff;
+    }
+    .miami{
+        background: linear-gradient(to right, #4C34E3, #EE346C);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        position: static;
+        top: 0px;
+        left: 0px;
+    }
+    .award-winning-text p{
+        font-size: 13px;
+        text-align: left;
+        padding: 30px 0px;
+        line-height: 23px;
+    }
+    .book-a-call{
+        margin-left: 10px;
+        margin-top: -5px;
+    }
+    /*TRUSTED BY SECTION*/
+.trusted-by{
+    font-size: 16px;
+    margin-top: 120px;
+}
+.icons{
+    display: flex;
+    gap: 50px;
+    margin-top: 40px;
+}
+.paperz, .gobona{
+    display: flex;
+    gap: 10px;
+}
+.paperz-icon img, .gobona-icon img{
+    width: 25.23px;
+    color: #04091E;
+}
+.paperz-image img, .gobona-image img{
+    width: 70.68px;
+}
+.paperz p, .gobona-image p{
+    font-size: 6.3px;
+    color: #04091E;
+}
+.dorfus img{
+    width: 70.68px;
+}
+.martino, .square{
+    display: flex;
+    gap: 10px;
+}
+.martino-icon img, .square-icons img{
+    width: 25.23px;
+}
+.martino-image img, .square-image img{
+    width: 70.68px;
+}
+.martino-image p, .square-image p{
+    font-size: 6.3px;
+    text-align: end;
+}
+}
+/*Desktop view*/
+@media(min-width: 769px){
+    .heroes-section{
+        display: flex;
+        flex-direction: row-reverse;
+        padding: 60px 65px;
+        margin-left: 35px;
+    }
+    .heroes-section img{
+        width: 460px;
+        height: 650px;
+        margin-left: 23px;
+        margin-top: 0px;
+        position: relative;
+    }
+    .miami-text{
+        position: relative;
+        font-size: 175px;
+        font-weight: 700;
+        letter-spacing: 0px;
+        text-align: left;
+        margin-top: 80px;
+        line-height: 160px;
+    }
+    .miami{
+        font-size: 200px;
+    }
+    .walker span{
+        position: absolute;
+        color: #fff;
+    }
+    .miami{
+        background: linear-gradient(to right, #4C34E3, #EE346C);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        position: static;
+        top: 0px;
+        left: 0px;
+    }
+    .award-winning-text p{
+        font-size: 25px;
+        text-align: left;
+        padding: 30px -0px;
+        line-height: 33px;
+    }
+    .book-a-call{
+        margin-left: 10px;
+        margin-top: -5px;
+    }
+        /*TRUSTED BY SECTION*/
+.trusted-by{
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 120px;
+    color: #12141DCC;
+}
+.icons{
+    display: flex;
+    gap: 100px;
+    margin-top: 60px;
+    margin-left: 20px;
+}
+.paperz, .gobona{
+    display: flex;
+    gap: 10px;
+}
+.paperz-icon img, .gobona-icon img{
+    width: 33px;
+    color: #04091E;
+}
+.paperz-image img, .gobona-image img{
+    width: 105.68px;
+}
+.paperz p, .gobona-image p{
+    font-size: 9.5px;
+    color: #04091E;
+}
+.dorfus img{
+    width: 105.68px;
+}
+.martino, .square{
+    display: flex;
+    gap: 10px;
+}
+.martino-icon img, .square-icons img{
+    width: 33px;
+}
+.martino-image img, .square-image img{
+    width: 105.68px;
+}
+.martino-image p, .square-image p{
+    font-size: 9px;
+    text-align: end;
+}
+}

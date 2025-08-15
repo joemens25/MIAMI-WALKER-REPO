@@ -1,0 +1,252 @@
+.features{
+    font-size: 10px;
+    background: linear-gradient(to left,#EE346C, #4C34E3);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 600; 
+    display: inline-block;
+}
+.giving-your-business{
+    font-size: 28px;
+    font-weight: 700;
+    color: #131313;
+    padding: 7px 0px;
+}
+.every-designer{
+    font-size: 12px;
+    font-weight: 500;
+    color: #AAAAAA;
+    line-height: 17px;
+    margin-top: 16px;
+}
+.button-u button{
+    width: 103px;
+    height: 40px;
+    margin-top: 30px;
+    background: #000;
+    color: #fff;
+    font-weight: 700px;
+    font-size: 14px;
+    position: absolute;
+    top: -5px;
+    cursor: pointer;
+    border: none;
+}
+.button-d button{
+    width: 100px;
+    height: 40px;
+    margin-top: 30px;
+    background: linear-gradient(to left,#EE346C, #4C34E3);
+    border: none;
+    font-weight: 700px;
+    font-size: 14px;
+    margin-left: 8px;
+}
+button:hover{
+    background: linear-gradient(to right, #4C34E3, #EE346C);
+    transform: scale(1.25);
+    border-radius: 5px;
+}
+.UX-Experience-elements img,
+.Product-Analysis img,
+.UI-Design-element img, 
+.product-design-element img{
+    width: 310px;
+    height: 145px;
+    margin-top: 34px;
+}
+.UX-Experience-elements img:hover,
+.Product-Analysis img:hover,
+.UI-Design-element img:hover, 
+.product-design-element img:hover{
+    transform: scale(1.05);
+}
+.ux-title, .product-title,
+ .UI-title, .product-design-title{
+    font-size: 22px;
+    color: #131313;
+    font-weight: 700;
+    margin-top: 10px;
+}
+.ux-text, .product-text, 
+ .UI-text, .product-design-text{
+    font-size: 16px;
+    color: #AAAAAA;
+    font-weight: 500;
+    margin-top: 10px;
+}
+.main-features-section{
+    margin-left: 30px;
+}
+.likes{
+display: none;
+}
+/*TABLET VIEW*/
+@media(min-width: 600px) and (max-width:899px){
+    .main-features-section{
+        margin-top: 100px;
+        margin-left: 45px;
+    } 
+    .button-u button{
+        margin-left: -30px;
+        font-size: 16px;
+    }
+    .button-d button{
+        margin-left: -20px;
+    }
+    .main-features-section{
+        display: flex;
+        gap: 80px;
+    }
+    .UX-Experience-elements img,
+.Product-Analysis img,
+.UI-Design-element img, 
+.product-design-element img{
+    width: 160px;
+    height: 75px;
+    margin-top: 34px;
+}
+.ux-title, .product-title,
+ .UI-title, .product-design-title{
+    font-size: 15.5px;
+    margin-top: 5px;
+}
+.ux-text, .product-text, 
+ .UI-text, .product-design-text{
+    font-size: 8px;
+}
+.giving-your-business{
+    font-size: 24px;
+}
+.every-designer{
+    font-size: 10px;
+}
+.features-images-section{
+    display: flex;
+    gap: 20px;
+}
+.first-images-section{
+    margin-top: 10px;
+}
+.second-images-section{
+    margin-top: -30px;
+}
+.likes{
+    display: flex;
+    gap: 80px;
+    padding: 50px;
+    margin-top: 60px;
+}
+.likes-12k img{
+    width: 120px; 
+}
+.likes-12k p, .likes-7k p,
+ .likes-270k p,
+.likes-10k p{
+    font-size: 14px;
+    color: #000000;
+}
+.likes-10k p{
+    font-size: 14px;
+    color: #000000;
+    white-space: nowrap;
+}
+.likes-7k img, .likes-10k img{
+    width: 95px;
+}
+.likes-270k img{
+    width: 105px;
+}
+}
+/*DESKTOP VIEW*/
+@media(min-width: 769px){
+    .main-features-section{
+        margin-top: 100px;
+        margin-left: 100px;
+    } 
+    .features-sections .giving-your-business{
+        font-size: 40px;
+    }
+    .features-sections .every-designer{
+        font-size: 17px;
+        line-height: 25px;
+    }
+    .button-u button{
+        margin-left: -30px;
+        font-size: 16px;
+    }
+    .button-d button{
+        margin-left: -20px;
+    }
+    .main-features-section{
+        display: flex;
+        gap: 80px;
+    }
+    .UX-Experience-elements img,
+    .Product-Analysis img,
+    .UI-Design-element img, 
+    .product-design-element img{
+        width: 278px;
+        height: 125px;
+        margin-top: 34px;
+    }
+    .ux-title, .product-title,
+     .UI-title, .product-design-title{
+        font-size: 25px;
+        margin-top: 5px;
+    }
+    .ux-text, .product-text, 
+     .UI-text, .product-design-text{
+        font-size: 14px;
+    }
+    .giving-your-business{
+        font-size: 24px;
+    }
+    .every-designer{
+        font-size: 10px;
+    
+    }
+    .features-images-section{
+        display: flex;
+        gap: 25px;
+    }
+    .first-images-section{
+        margin-top: 30px;
+    }
+    .second-images-section{
+        margin-top: -30px;
+    }
+    .likes{
+        display: flex;
+        gap: 190px;
+        margin-top: 130px;
+        align-items: center;
+        justify-content: center;
+    }
+    .likes-12k img{
+        width: 120px; 
+    }
+    .likes-12k p, .likes-7k p,
+    .likes-10k p, .likes-10k p{
+        font-size: 16px;
+        color: #000000;
+    }
+    .likes-7k img, .likes-10k img{
+        width: 110px;
+    }
+    .likes-270k img{
+        width: 140px;
+    }
+    .likes-270k{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .likes-7k{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+
